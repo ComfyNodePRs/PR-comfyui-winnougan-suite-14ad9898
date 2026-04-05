@@ -35,4 +35,4 @@ Clone into your ComfyUI custom_nodes folder:
 
 ```bash
 cd ComfyUI/custom_nodes
-git clone https://github.com/YOURNAME/comfyui-winnougan-suite
+git clone https://github.com/Winnougan/comfyui-winnougan-suite.git
