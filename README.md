@@ -11,7 +11,7 @@ Built for speed, clarity, and real production use.
 - Clean, intuitive nodes
 - Prebuilt resolution presets
 - Batch-friendly workflows
-- Designed for SDXL, WAN, and future pipelines
+- Designed for Flux2, Flux Klein, Z-Image Turbo, WAN, and future pipelines
 - Lightweight and fast
 
 ---
