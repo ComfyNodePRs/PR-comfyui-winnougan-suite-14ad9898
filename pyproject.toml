@@ -1,0 +1,16 @@
+# pyproject.toml
+
+[project]
+name = "comfyui-winnougan-suite"  # lowercase, hyphens only
+description = "🎛️ Winnougan Suite for ComfyUI: Collection of custom nodes including LTX Resolution Picker and other utilities."
+version = "1.0.0"  # semantic versioning: MAJOR.MINOR.PATCH
+license = { file = "LICENSE.txt" }
+dependencies = []  # add packages here if any of your nodes require them
+
+[project.urls]
+Repository = "https://github.com/Winnougan/comfyui-winnougan-suite"
+
+[tool.comfy]
+PublisherId = "winnougan"  # your ComfyUI PublisherId
+DisplayName = "🎛️ Winnougan Suite"  # name that will appear in ComfyUI registry
+Icon = "https://raw.githubusercontent.com/Winnougan/comfyui-winnougan-suite/main/icon.png"  # optional, hosted image max 800x400px
